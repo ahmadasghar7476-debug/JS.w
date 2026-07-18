@@ -1,2 +1,2 @@
-# JS.w
+# JS.
 a code repo for JavaScript
